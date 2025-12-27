@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    width:100% ;
+    height:10vh ;
+    background-color:black ;
+}
+.heroSection{
+    width: 100%;
+    height: 30vh;
+    background-color: blue;
+}
+main{
+    width: 100%;
+    height: 50vh;
+    background-color: blanchedalmond;
+    display: flex;
+}
+footer{
+    width: 100%;
+    height: 10vh;
+    background-color: red;
+}
+.col1{
+    width:20% ;
+    height:100% ;
+    background-color: blueviolet;
+}
+.col2{
+    width: 50%;
+    height: 100%;
+    background-color: olive;
+}
+.col3{
+    width: 30%;
+    height: 100%;
+    background-color:black;
+
+}
